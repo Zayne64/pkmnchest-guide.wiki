@@ -1,4 +1,6 @@
 Pokeball editing can be done by changing the number in the ball section
+
+This is based off of PKSM's pokeball order.
 # List of Pokeballs
 1 - Master Ball
 
@@ -12,7 +14,7 @@ Pokeball editing can be done by changing the number in the ball section
 
 6 - Net Ball
 
-7 - ???
+7 - Dive Ball
 
 8 - Nest Ball
 
